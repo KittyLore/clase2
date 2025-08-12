@@ -1,4 +1,4 @@
-
+// Excelente trabjo 
 
 public void main(){
 
@@ -6,7 +6,7 @@ public void main(){
 
 }
 
-
+// A mi me funciona
 
 public void saludo(){
 
