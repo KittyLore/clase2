@@ -1,4 +1,4 @@
-// falla X2
+
 
 public void main(){
 
@@ -6,10 +6,10 @@ public void main(){
 
 }
 
-// falla
+
 
 public void saludo(){
 
-    return "Holiii, ¿como estas?"
+    return "Hi what's up?"
 
 }  
